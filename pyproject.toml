@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-cephy-lazy-nodes"
+version = "0.1.0"
+description = "Small ComfyUI nodes that remove needless workflow friction."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Molinist/ComfyUI-Cephy-Lazy-Nodes"
+
+[tool.comfy]
+PublisherId = "cephy"
+DisplayName = "Cephy Lazy Nodes"
+Icon = ""
